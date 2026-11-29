@@ -30,6 +30,6 @@ Desk Dashboard turns an Android tablet into a dedicated, low-latency hardware co
 
 ## Follow & Get Notified
 
-* **Instagram:** `@your_deskdash_handle` — Watch short hardware demos of every feature above.
+* **Instagram:** `@deskdashboard` — Watch short hardware demos of every feature above.
 * **Release Updates:** Click **Watch → Custom → Releases** at the top of this repo to get notified the moment the public plugin SDK and APK drop.
 * **Widget Ideas:** Have a local device or workflow you want supported? Open an issue or drop a suggestion in **Discussions**.
